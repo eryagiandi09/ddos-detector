@@ -5787,12 +5787,12 @@
     "11155111": {
       "events": {},
       "links": {},
-      "address": "0x36Fab394Cb12995241AA1D31EF6df64f5b25fEB9",
-      "transactionHash": "0x1f01c5f7fb0664ad4a04b6fdd50f303d5f6df1709e8af7e02c928314e4e5e4b7"
+      "address": "0xb7a98D314AbCdD7008eAcE819ab93a8973154365",
+      "transactionHash": "0x2177f026bce03740b0acc8b453d470131b48bca90be80dac3986fab1a7c24ec1"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2025-07-22T07:50:03.692Z",
+  "updatedAt": "2025-08-07T03:00:42.482Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",
